@@ -1,0 +1,16 @@
+TRILOGIA ANAMORISMO - CONSULTA SIMPLIFICADA
+
+Publique o index.html e a pasta assets no GitHub Pages.
+A consulta de apoiadores funciona diretamente no site: primeiro nome + quatro últimos dígitos.
+Contribuintes de R$ 60 ou R$ 70 (somente Spin Off físico) podem solicitar incluir Anamorismo por R$ 50 adicionais durante a pré-venda, via WhatsApp. Não usar links de pagamento do valor integral para essa complementação.
+40 registros válidos de contribuições (registro de R$ 25 de Simone ignorado), com três números complementados conforme informado.
+Para Simone Jorge, apenas R$ 60 foram considerados, conforme pedido do autor.
+Para os demais casos, manter todas as contribuições registradas.
+Os dados de consulta no HTML estão cifrados, sem nome ou parte de telefone em texto claro.
+Não é necessário Supabase, planilha publicada, nem configurações adicionais.
+
+ATENÇÃO: nome + 4 dígitos é um identificador de conveniência, NÃO autenticação forte.
+Mesmo cifrados, dados em um site estático não são protegidos contra tentativas de força bruta deliberadas.
+Para confidencialidade real, a consulta precisaria de verificação de identidade em um servidor.
+
+Mantenha os links do Mercado Pago; desative também os links de cobrança no painel após 24/12/2026.
