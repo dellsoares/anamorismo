@@ -5,13 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#07111b" name="theme-color"/>
-<meta content="Spin Off: O meu lado, o seu lado e a verdade, o segundo livro da Trilogia Anamorismo, de Wendell Soares. Pré-venda até 24 de dezembro de 2026. Lançamento em 31 de janeiro de 2027." name="description"/>
-<meta content="website" property="og:type"/>
-<meta content="pt_BR" property="og:locale"/>
-<meta content="Spin Off | Pré-venda oficial | Trilogia Anamorismo" property="og:title"/>
-<meta content="O meu lado, o seu lado e a verdade. Pré-venda do segundo volume até 24 de dezembro. Lançamento em 31 de janeiro de 2027." property="og:description"/>
-<!-- Ao publicar, acrescente uma URL absoluta de og:image da imagem de compartilhamento. -->
-<title>Spin Off | Pré-venda até 24/12 | Trilogia Anamorismo</title>
+
+
+
+
+
+
+<title>Spin Off - Pré-venda | Trilogia Anamorismo - Wendell Soares</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,300;1,400;1,500&amp;display=swap" rel="stylesheet"/>
@@ -255,8 +255,44 @@ body{padding-top:74px}
 .supporter-lookup-upgrade p{margin:0 0 10px;line-height:1.55}
 .supporter-lookup-upgrade p:first-child strong{font-size:16px;color:var(--gold-soft)}
 .supporter-upgrade-btn{margin-top:6px;cursor:pointer;font-size:12px!important;max-width:100%;white-space:normal} 
+
+/* Fundo oficial da seção Trilogia, composição teatral enviada pelo autor. */
+.trilogy-scene{
+  background-color:#0a1823;
+  background-image:linear-gradient(180deg,rgba(5,13,20,.27),rgba(5,13,20,.18) 56%,rgba(5,13,20,.41)),url('assets/fundo-trilogia.webp');
+  background-repeat:no-repeat;
+  background-position:center center;
+  background-size:cover;
+}
+.trilogy-scene:before{background:linear-gradient(90deg,rgba(5,13,20,.16),transparent 25%,transparent 75%,rgba(5,13,20,.16))}
+.trilogy-scene-glow{opacity:.42}
+.trilogy-scene .trilogy-hero{width:87%;max-width:960px;max-height:86%;filter:drop-shadow(0 23px 22px rgba(0,0,0,.66))}
+@media(max-width:820px){.trilogy-scene .trilogy-hero{width:91%;max-height:89%}}
+@media(max-width:600px){
+ .trilogy-scene{background-image:linear-gradient(180deg,rgba(5,13,20,.28),rgba(5,13,20,.35)),url('assets/fundo-trilogia.webp');background-position:center center}
+ .trilogy-scene .trilogy-hero{width:101%;max-height:88%;object-fit:contain}
+}
+
+/* Sinopses - modais nativos, cantos discretos e movimento suave. */
+.volume .sinopse-trigger{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;padding:10px 14px;border-radius:5px;background:rgba(230,180,90,.1);border:1px solid rgba(230,180,90,.63);color:#f6d799;font:700 12px/1.3 'Roboto',Arial,sans-serif;cursor:pointer;letter-spacing:.04em;transition:background .22s,transform .24s}
+.volume .sinopse-trigger:hover,.volume .sinopse-trigger:focus-visible{background:rgba(230,180,90,.23);transform:translateY(-2px)}
+.volume.featured .sinopse-trigger{margin-right:10px;margin-bottom:9px}
+.sinopse-dialog{width:min(570px,calc(100vw - 30px));max-height:min(84vh,780px);margin:auto;border:1px solid rgba(230,180,90,.48);border-radius:7px;background:linear-gradient(150deg,#142d3e,#081823);color:#f5ede0;box-shadow:0 35px 90px rgba(0,0,0,.65);padding:0;overflow-y:auto;overscroll-behavior:contain}
+.sinopse-dialog::backdrop{background:rgba(0,5,12,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.sinopse-dialog[open]{animation:sinopse-entrada .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes sinopse-entrada{from{transform:translateY(13px);opacity:0}to{transform:translateY(0);opacity:1}}
+.sinopse-dialog-inner{padding:clamp(22px,4vw,35px);position:relative}
+.sinopse-close{position:absolute;top:12px;right:12px;width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(230,180,90,.45);background:#0a1825;color:#fff;border-radius:5px;cursor:pointer;font:400 27px/1 Arial}
+.sinopse-top{display:flex;align-items:center;gap:18px;padding-right:24px;margin-bottom:20px}
+.sinopse-top img{width:108px;height:108px;border-radius:4px;object-fit:cover;flex:none}
+.sinopse-overline{font-size:10px;text-transform:uppercase;color:#e6b45a;letter-spacing:.11em;margin:0 0 8px}
+.sinopse-top h2{font:600 clamp(25px,4vw,36px)/1.15 Roboto,Arial,sans-serif;margin:0}
+.sinopse-texto p{font:400 16px/1.7 Roboto,Arial,sans-serif;color:#e7e1d5;margin:0 0 16px}
+.sinopse-finalizar{padding:10px 20px;margin-top:7px;border:1px solid #e6b45a;border-radius:5px;background:transparent;color:#f5dfbb;cursor:pointer;font:600 13px Roboto,Arial,sans-serif}
+@media(max-width:460px){.sinopse-top img{width:74px;height:74px}.sinopse-dialog-inner{padding:20px}.sinopse-texto p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.sinopse-dialog[open]{animation:none}.volume .sinopse-trigger{transition:none}}
 </style>
-</head>
+<link href="https://dellsoares.github.io/anamorismo/" rel="canonical"/><meta content="Spin Off, volume 2 da Trilogia Anamorismo de Wendell Soares. Pré-venda até 24/12/2026. Lançamento em 31/01/2027. Livro avulso ou combo com Anamorismo." name="description"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Wendell Soares" name="author"/><meta content="website" property="og:type"/><meta content="pt_BR" property="og:locale"/><meta content="Trilogia Anamorismo" property="og:site_name"/><meta content="https://dellsoares.github.io/anamorismo/" property="og:url"/><meta content="Spin Off | Pré-venda oficial da Trilogia Anamorismo" property="og:title"/><meta content="A história continua. Garanta Spin Off até 24 de dezembro. Lançamento em 31 de janeiro de 2027. Livro avulso ou combo com Anamorismo." property="og:description"/><meta content="https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Spin Off, segundo livro da Trilogia Anamorismo, de Wendell Soares. Lançamento 31/01/2027." property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="Spin Off - Trilogia Anamorismo" name="twitter:title"/><meta content="Pré-venda até 24/12. Lançamento em 31/01/2027. Livro de Wendell Soares." name="twitter:description"/><meta content="https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg" name="twitter:image"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dellsoares.github.io/anamorismo/#site","name":"Trilogia Anamorismo","url":"https://dellsoares.github.io/anamorismo/","inLanguage":"pt-BR","publisher":{"@id":"https://dellsoares.github.io/anamorismo/#autor"}},{"@type":"WebPage","@id":"https://dellsoares.github.io/anamorismo/#pagina","url":"https://dellsoares.github.io/anamorismo/","name":"Spin Off - Pré-venda | Trilogia Anamorismo","description":"Pré-venda de Spin Off, volume 2 da Trilogia Anamorismo, escrita por Wendell Soares.","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#site"},"about":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg","width":1200,"height":630},"inLanguage":"pt-BR"},{"@type":"Person","@id":"https://dellsoares.github.io/anamorismo/#autor","name":"Wendell Soares","url":"https://wendellsoares.jor.br","sameAs":["https://wendellsoares.com.br/"]},{"@type":"BookSeries","@id":"https://dellsoares.github.io/anamorismo/#serie","name":"Trilogia Anamorismo","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"hasPart":[{"@id":"https://dellsoares.github.io/anamorismo/#anamorismo"},{"@id":"https://dellsoares.github.io/anamorismo/#spin-off"},{"@id":"https://dellsoares.github.io/anamorismo/#retrogosto"}],"inLanguage":"pt-BR"},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#anamorismo","name":"Anamorismo: É possível nunca se apaixonar por alguém?","description":"É possível nunca se apaixonar por alguém? Fernando, o protagonista de Anamorismo, decide fugir da necessidade de estar com outra pessoa e tenta viver os encontros sem transformar o desejo em compromisso.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/anamorismo-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":1},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#spin-off","name":"Spin Off: O meu lado, o seu lado e a verdade","description":"Segundo livro da Trilogia Anamorismo. Pré-venda até 24 de dezembro de 2026. Lançamento em 31 de janeiro de 2027.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/spin-off-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":2,"datePublished":"2027-01-31","offers":[{"@type":"Offer","price":60,"priceCurrency":"BRL","url":"https://mpago.la/1vAsu1W","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Entrega em mãos"},{"@type":"Offer","price":70,"priceCurrency":"BRL","url":"https://mpago.la/1N3MyHa","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Envio incluído"}]},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#retrogosto","name":"Retrogosto: silêncio, travo e o som dos acordes possíveis","description":"Todas as histórias são iguais, contudo, o que fica quando elas escrevem seu capítulo final tem um gosto único em cada um.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/retrogosto-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":3},{"@type":"Product","@id":"https://dellsoares.github.io/anamorismo/#combo","name":"Combo Anamorismo + Spin Off","description":"Os dois primeiros volumes físicos da Trilogia Anamorismo.","image":"https://dellsoares.github.io/anamorismo/assets/trilogia-nova.webp","brand":{"@type":"Brand","name":"Trilogia Anamorismo"},"offers":[{"@type":"Offer","price":110,"priceCurrency":"BRL","url":"https://mpago.la/1ArLn8D","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Entrega em mãos"},{"@type":"Offer","price":120,"priceCurrency":"BRL","url":"https://mpago.la/24c8ZGp","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Envio incluído"}]}]}</script></head>
 <body>
 <div class="announcement" id="announcement">Última janela de pré-venda <b>até 24 de dezembro de 2026</b> · lançamento 31/01/2027</div>
 <nav aria-label="Navegação principal" class="nav"><div class="nav-inner">
@@ -302,9 +338,9 @@ body{padding-top:74px}
 <img alt="Os três livros da Trilogia Anamorismo: Anamorismo, Spin Off e Retrogosto" class="trilogy-hero" height="1024" loading="lazy" src="assets/trilogia-nova.webp" width="1536"/>
 <div aria-hidden="true" class="trilogy-scene-floor"></div>
 </div><div class="trilogy-list">
-<article class="volume reveal"><div class="volume-number">01</div><span class="volume-status">Primeiro livro · lançado</span><h3>Anamorismo</h3><p>É possível nunca se apaixonar por alguém? Uma pergunta que parece simples até alguém responder com sinceridade.</p></article>
-<article class="volume featured reveal"><div class="volume-number">02</div><span class="volume-status">Pré-venda aberta</span><h3>Spin Off</h3><p>O meu lado, o seu lado e a verdade. Quando cada versão parece verdadeira, qual delas sobrevive?</p><a href="#pre-venda">Garantir meu exemplar ↗</a></article>
-<article class="volume reveal volume-retrogosto"><div class="volume-number">03</div><span class="volume-status">Terceiro livro · em preparação</span><h3>Retrogosto</h3><p>Todas as histórias são iguais, contudo, o que fica quando elas escrevem seu capítulo final tem um gosto único em cada um.</p><p>Doce, amargo, azedo, salgado.<br/>Umami.</p><p>E na maioria das vezes, a sinestesia - e nossa incapacidade de ver sob a ótica da realidade - misturas tudo isso.</p><p>Mas afinal, o travo na boca serve para quê?</p></article>
+<article class="volume reveal"><div class="volume-number">01</div><span class="volume-status">Primeiro livro · lançado</span><h3>Anamorismo</h3><p>É possível nunca se apaixonar por alguém? Uma pergunta que parece simples até alguém responder com sinceridade.</p><button aria-controls="sinopse-anamorismo" aria-haspopup="dialog" aria-label="Ler sinopse de Anamorismo" class="sinopse-trigger" data-open-sinopse="anamorismo" type="button">Ler sinopse  ↗</button></article>
+<article class="volume featured reveal"><div class="volume-number">02</div><span class="volume-status">Pré-venda aberta</span><h3>Spin Off</h3><p>O meu lado, o seu lado e a verdade. Quando cada versão parece verdadeira, qual delas sobrevive?</p><button aria-controls="sinopse-spin-off" aria-haspopup="dialog" aria-label="Ler sinopse de Spin Off" class="sinopse-trigger" data-open-sinopse="spin-off" type="button">Ler sinopse  ↗</button><a href="#pre-venda">Garantir meu exemplar ↗</a></article>
+<article class="volume reveal volume-retrogosto"><div class="volume-number">03</div><span class="volume-status">Terceiro livro · em preparação</span><h3>Retrogosto</h3><p>Silêncio, travo e o som dos acordes possíveis.</p><button aria-controls="sinopse-retrogosto" aria-haspopup="dialog" aria-label="Ler sinopse de Retrogosto" class="sinopse-trigger" data-open-sinopse="retrogosto" type="button">Ler sinopse  ↗</button></article>
 </div></div></section>
 <section aria-labelledby="titulo-musica" class="section music-section" id="musica">
 <div class="wrap">
@@ -364,9 +400,6 @@ body{padding-top:74px}
 <div class="supporter-query" id="consulta-apoio">
 <div class="supporters-tag">Comprou e não lembra?</div>
 <h3>Confira como você ajudou.</h3>
-
-
-
 <p>Informe seu primeiro nome e os quatro últimos dígitos do celular usado no financiamento. Você verá os itens da contribuição registrada.</p>
 <form autocomplete="off" class="supporter-lookup-form" id="supporter-lookup">
 <div class="supporter-lookup-field"><label for="supporter-first">Primeiro nome</label><input autocomplete="given-name" id="supporter-first" maxlength="60" name="primeiro_nome" placeholder="Ex.: Maria" required="" type="text"/></div>
@@ -380,7 +413,7 @@ body{padding-top:74px}
 </div>
 </div></aside>
 <section class="section final-section"><div class="wrap"><p class="eyebrow">31 de janeiro de 2027</p><h2 class="title">Há histórias que<br/><em>não terminam</em><br/>quando acabam.</h2><p>O segundo volume da Trilogia Anamorismo está chegando. Garanta seu exemplar até 24 de dezembro.</p><a class="button button-gold" href="#pre-venda">Escolher meus livros ↗</a></div></section>
-</main>
+</main><dialog aria-labelledby="sinopse-titulo-retrogosto" class="sinopse-dialog" id="sinopse-retrogosto"><div class="sinopse-dialog-inner"><button aria-label="Fechar sinopse" class="sinopse-close" data-close-sinopse="" type="button">×</button><div class="sinopse-top"><img alt="Capa de Retrogosto" height="1024" loading="lazy" src="assets/retrogosto-1x1.webp" width="1024"/><div><p class="sinopse-overline">Volume 03  -  Trilogia Anamorismo</p><h2 id="sinopse-titulo-retrogosto">Retrogosto</h2></div></div><div class="sinopse-texto"><p>Todas as histórias são iguais, contudo, o que fica quando elas escrevem seu capítulo final tem um gosto único em cada um.</p><p>Doce, amargo, azedo, salgado. Umami.</p><p>E na maioria das vezes, a sinestesia - e nossa incapacidade de ver sob a ótica da realidade - misturas tudo isso.</p><p>Mas afinal, o travo na boca serve para quê?</p></div><button class="sinopse-finalizar" data-close-sinopse="" type="button">Fechar</button></div></dialog><dialog aria-labelledby="sinopse-titulo-spin-off" class="sinopse-dialog" id="sinopse-spin-off"><div class="sinopse-dialog-inner"><button aria-label="Fechar sinopse" class="sinopse-close" data-close-sinopse="" type="button">×</button><div class="sinopse-top"><img alt="Capa de Spin Off" height="1024" loading="lazy" src="assets/spin-off-1x1.webp" width="1024"/><div><p class="sinopse-overline">Volume 02  -  Trilogia Anamorismo</p><h2 id="sinopse-titulo-spin-off">Spin Off</h2></div></div><div class="sinopse-texto"><p>Todo mundo conta a própria versão. O problema começa quando as versões se encontram - e descobrem que não cabem na mesma frase nem mesmo na mesma história.</p><p>Em Spin Off, a investigação começada em Anamorismo continua: o que acontece com o amor quando ele deixa de ser apenas sentimento e passa a ser memória, escolha, culpa e distância?</p><p>Não é uma história sobre vencedores. É sobre gente tentando entender por que certas pessoas permanecem, mesmo quando tudo, aparentemente, acabou. Ou sequer começou.</p></div><button class="sinopse-finalizar" data-close-sinopse="" type="button">Fechar</button></div></dialog><dialog aria-labelledby="sinopse-titulo-anamorismo" class="sinopse-dialog" id="sinopse-anamorismo"><div class="sinopse-dialog-inner"><button aria-label="Fechar sinopse" class="sinopse-close" data-close-sinopse="" type="button">×</button><div class="sinopse-top"><img alt="Capa de Anamorismo" height="1024" loading="lazy" src="assets/anamorismo-1x1.webp" width="1024"/><div><p class="sinopse-overline">Volume 01  -  Trilogia Anamorismo</p><h2 id="sinopse-titulo-anamorismo">Anamorismo</h2></div></div><div class="sinopse-texto"><p>É possível nunca se apaixonar por alguém? Fernando, o protagonista de Anamorismo, decide fugir da necessidade de estar com outra pessoa e tenta viver os encontros sem transformar o desejo em compromisso.</p><p>Entre situações cotidianas e contradições, a pergunta que dá nome ao primeiro volume acompanha suas escolhas: é possível passar pela vida sem se apaixonar por alguém?</p></div><button class="sinopse-finalizar" data-close-sinopse="" type="button">Fechar</button></div></dialog>
 <footer class="footer"><div class="wrap footer-centered">
 <img alt="Trilogia Anamorismo" class="footer-anamorismo" height="204" loading="lazy" src="assets/logo-anamorismo.webp" width="750"/>
 <p>criado por <a href="https://wendellsoares.jor.br" rel="noopener noreferrer" target="_blank">Wendell Soares</a></p>
@@ -516,11 +549,14 @@ body{padding-top:74px}
           const title=document.createElement('strong');title.textContent='Quer completar a dupla?';heading.append(title);
           const desc=document.createElement('p');
           desc.textContent='Você já garantiu Spin Off por '+item.valor+'. Se quiser incluir Anamorismo, ainda dá tempo: basta complementar R$ 50,00 e você recebe os dois livros, mantendo a mesma modalidade de entrega.';
-          const btn=document.createElement('button');btn.type='button';btn.className='button button-gold supporter-upgrade-btn';btn.textContent='Quero incluir Anamorismo ↗';
-          btn.addEventListener('click',()=>{
-            const msg='Olá, Wendell! Já participei do financiamento coletivo e garanti Spin Off por '+item.valor+'. Quero complementar R$ 50,00 para receber também Anamorismo. Como faço?';
-            openWhatsAppPopup('https://wa.me/5531983073854?text='+encodeURIComponent(msg));
-          });
+          // Link de complementação exclusivo para apoiadores com Spin Off já pago (R$ 60 ou R$ 70).
+          // Não aparece nas opções públicas de pré-venda.
+          const btn=document.createElement('a');
+          btn.className='button button-gold supporter-upgrade-btn';
+          btn.href='https://mpago.la/1tn8ExP';
+          btn.target='_blank';
+          btn.rel='noopener noreferrer';
+          btn.textContent='Completar minha compra - R$ 50,00 ↗';
           box.append(heading,desc,btn);article.append(box);
         }
         consultResult.append(article);
@@ -585,4 +621,17 @@ body{padding-top:74px}
   }else items.forEach(e=>e.classList.add('shown'));
 })();
 </script>
-</body></html>
+<script>(()=>{
+  for(const button of document.querySelectorAll('[data-open-sinopse]')){
+    button.addEventListener('click',()=>{
+      const dialog=document.getElementById('sinopse-'+button.dataset.openSinopse);
+      if(dialog && typeof dialog.showModal==='function') dialog.showModal();
+    });
+  }
+  for(const button of document.querySelectorAll('[data-close-sinopse]')){
+    button.addEventListener('click',()=>button.closest('dialog')?.close());
+  }
+  for(const dialog of document.querySelectorAll('.sinopse-dialog')){
+    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+  }
+})();</script></body></html>

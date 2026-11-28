@@ -1,16 +1,25 @@
-TRILOGIA ANAMORISMO - CONSULTA SIMPLIFICADA
+TRILOGIA ANAMORISMO - SITE COM SINOPSES E SEO
 
-Publique o index.html e a pasta assets no GitHub Pages.
-A consulta de apoiadores funciona diretamente no site: primeiro nome + quatro últimos dígitos.
-Contribuintes de R$ 60 ou R$ 70 (somente Spin Off físico) podem solicitar incluir Anamorismo por R$ 50 adicionais durante a pré-venda, via WhatsApp. Não usar links de pagamento do valor integral para essa complementação.
-40 registros válidos de contribuições (registro de R$ 25 de Simone ignorado), com três números complementados conforme informado.
-Para Simone Jorge, apenas R$ 60 foram considerados, conforme pedido do autor.
-Para os demais casos, manter todas as contribuições registradas.
-Os dados de consulta no HTML estão cifrados, sem nome ou parte de telefone em texto claro.
-Não é necessário Supabase, planilha publicada, nem configurações adicionais.
+PUBLICAÇÃO
+Envie index.html, robots.txt, sitemap.xml e a pasta assets para a RAIZ do repositório do site.
+URL usada para canonical, sitemap, dados estruturados e thumb:
+  https://dellsoares.github.io/anamorismo/
 
-ATENÇÃO: nome + 4 dígitos é um identificador de conveniência, NÃO autenticação forte.
-Mesmo cifrados, dados em um site estático não são protegidos contra tentativas de força bruta deliberadas.
-Para confidencialidade real, a consulta precisaria de verificação de identidade em um servidor.
+Se usar um domínio próprio, substitua esta URL ABSOLUTA no index.html, sitemap.xml e robots.txt.
 
-Mantenha os links do Mercado Pago; desative também os links de cobrança no painel após 24/12/2026.
+SINOPSES
+Os três cards 01/02/03 têm botão "Ler sinopse" e janela própria.
+O texto de Retrogosto é o original fornecido pelo autor.
+Os textos 01 e 02 usam uma versão editorial do material disponível (01 com resumo contextual, 02 com trechos do próprio site). Se houver uma versão literal mais extensa do autor, substitua somente o conteúdo dos modais.
+
+SEO
+Imagem de compartilhamento: assets/compartilhamento-anamorismo.jpg (1200x630px).
+Meta description, canonical, Open Graph, Twitter cards, Schema.org em JSON-LD.
+Sitemap.xml lista a URL principal.
+IMPORTANTE: em GitHub Pages com URL de projeto (/anamorismo/), o robots.txt autoritativo deve estar na RAIZ DO HOST (https://dellsoares.github.io/robots.txt). O robots.txt deste pacote serve ao site quando publicado na raiz de um domínio próprio, ou como referência para o arquivo da raiz do host. Sitemap.xml pode ficar no caminho /anamorismo/sitemap.xml.
+
+COMPRAS
+Os 4 links de checkout e o complemento de R$ 50 foram preservados.
+A consulta simplificada está no HTML estático: NÃO constitui autenticação segura.
+
+Lançamento: 31/01/2027. Fim da pré-venda: 24/12/2026 às 23h59.
