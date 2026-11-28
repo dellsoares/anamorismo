@@ -291,6 +291,73 @@ body{padding-top:74px}
 .sinopse-finalizar{padding:10px 20px;margin-top:7px;border:1px solid #e6b45a;border-radius:5px;background:transparent;color:#f5dfbb;cursor:pointer;font:600 13px Roboto,Arial,sans-serif}
 @media(max-width:460px){.sinopse-top img{width:74px;height:74px}.sinopse-dialog-inner{padding:20px}.sinopse-texto p{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.sinopse-dialog[open]{animation:none}.volume .sinopse-trigger{transition:none}}
+
+/* AJUSTE FINAL: a arte do camarim ocupa o campo visual inteiro da Trilogia.
+   O fundo é uma imagem real separada da arte dos livros e mantém sua proporção. */
+.trilogy-section{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#07111b;
+}
+.trilogy-section::before{
+  content:"";
+  position:absolute;
+  z-index:-2;
+  inset:-4% 0;
+  pointer-events:none;
+  background-image:url('assets/fundo-trilogia.webp');
+  background-size:cover;
+  background-position:center 43%;
+  background-repeat:no-repeat;
+  opacity:.52;
+  transform:translate3d(0,var(--trilogy-background-drift,0px),0) scale(1.04);
+  will-change:transform;
+}
+.trilogy-section::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(180deg, #07111b 0%, rgba(7,17,27,.34) 12%, rgba(7,17,27,.32) 45%, rgba(7,17,27,.66) 85%, #07111b 100%),
+             linear-gradient(90deg,rgba(7,17,27,.45), transparent 23%, transparent 77%, rgba(7,17,27,.45));
+}
+.trilogy-section .trilogy-heading,.trilogy-section .trilogy-list{position:relative;z-index:1}
+.trilogy-scene{
+  background-image:linear-gradient(90deg,rgba(3,12,19,.38),rgba(3,12,19,.07) 48%,rgba(3,12,19,.09)),url('assets/fundo-trilogia.webp')!important;
+  background-color:#091823;
+  background-position:center center;
+  background-size:cover;
+  border-radius:5px;
+  border-color:rgba(242,214,165,.20);
+  box-shadow:0 32px 80px rgba(0,0,0,.36);
+}
+.trilogy-scene:before{background:linear-gradient(180deg,rgba(4,12,20,.18), transparent 28%,transparent 75%,rgba(4,12,20,.35))}
+.trilogy-scene-glow{opacity:.18;filter:blur(46px)}
+.trilogy-scene .trilogy-hero{
+  width:81%;max-width:895px;max-height:85%;object-fit:contain;
+  transform:translate3d(-9%,var(--trilogy-drift,0px),0);
+  filter:drop-shadow(0 18px 24px rgba(0,0,0,.68));
+}
+.trilogy-scene-floor{opacity:.45}
+.trilogy-section .volume{background:rgba(4,17,27,.88);backdrop-filter:blur(5px)}
+.trilogy-section .volume.featured{background:linear-gradient(150deg,rgba(22,51,70,.95),rgba(14,35,50,.95))}
+@media(max-width:820px){
+ .trilogy-section::before{background-position:45% 34%;opacity:.42}
+ .trilogy-scene{aspect-ratio:4/3}
+ .trilogy-scene .trilogy-hero{width:86%;max-height:86%;transform:translate3d(-5%,var(--trilogy-drift,0px),0)}
+}
+@media(max-width:600px){
+ .trilogy-section::before{background-position:56% 24%;opacity:.32}
+ .trilogy-section::after{background:linear-gradient(180deg,#07111b 0%,rgba(7,17,27,.3) 22%,rgba(7,17,27,.72) 75%,#07111b)}
+ .trilogy-scene{aspect-ratio:4/3;background-position:53% center}
+ .trilogy-scene .trilogy-hero{width:92%;max-height:90%;transform:translate3d(-3%,var(--trilogy-drift,0px),0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .trilogy-section::before{transform:none!important;will-change:auto}
+ .trilogy-scene .trilogy-hero{transform:translateX(-9%)!important;will-change:auto}
+}
 </style>
 <link href="https://dellsoares.github.io/anamorismo/" rel="canonical"/><meta content="Spin Off, volume 2 da Trilogia Anamorismo de Wendell Soares. Pré-venda até 24/12/2026. Lançamento em 31/01/2027. Livro avulso ou combo com Anamorismo." name="description"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Wendell Soares" name="author"/><meta content="website" property="og:type"/><meta content="pt_BR" property="og:locale"/><meta content="Trilogia Anamorismo" property="og:site_name"/><meta content="https://dellsoares.github.io/anamorismo/" property="og:url"/><meta content="Spin Off | Pré-venda oficial da Trilogia Anamorismo" property="og:title"/><meta content="A história continua. Garanta Spin Off até 24 de dezembro. Lançamento em 31 de janeiro de 2027. Livro avulso ou combo com Anamorismo." property="og:description"/><meta content="https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Spin Off, segundo livro da Trilogia Anamorismo, de Wendell Soares. Lançamento 31/01/2027." property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="Spin Off - Trilogia Anamorismo" name="twitter:title"/><meta content="Pré-venda até 24/12. Lançamento em 31/01/2027. Livro de Wendell Soares." name="twitter:description"/><meta content="https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg" name="twitter:image"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dellsoares.github.io/anamorismo/#site","name":"Trilogia Anamorismo","url":"https://dellsoares.github.io/anamorismo/","inLanguage":"pt-BR","publisher":{"@id":"https://dellsoares.github.io/anamorismo/#autor"}},{"@type":"WebPage","@id":"https://dellsoares.github.io/anamorismo/#pagina","url":"https://dellsoares.github.io/anamorismo/","name":"Spin Off - Pré-venda | Trilogia Anamorismo","description":"Pré-venda de Spin Off, volume 2 da Trilogia Anamorismo, escrita por Wendell Soares.","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#site"},"about":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://dellsoares.github.io/anamorismo/assets/compartilhamento-anamorismo.jpg","width":1200,"height":630},"inLanguage":"pt-BR"},{"@type":"Person","@id":"https://dellsoares.github.io/anamorismo/#autor","name":"Wendell Soares","url":"https://wendellsoares.jor.br","sameAs":["https://wendellsoares.com.br/"]},{"@type":"BookSeries","@id":"https://dellsoares.github.io/anamorismo/#serie","name":"Trilogia Anamorismo","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"hasPart":[{"@id":"https://dellsoares.github.io/anamorismo/#anamorismo"},{"@id":"https://dellsoares.github.io/anamorismo/#spin-off"},{"@id":"https://dellsoares.github.io/anamorismo/#retrogosto"}],"inLanguage":"pt-BR"},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#anamorismo","name":"Anamorismo: É possível nunca se apaixonar por alguém?","description":"É possível nunca se apaixonar por alguém? Fernando, o protagonista de Anamorismo, decide fugir da necessidade de estar com outra pessoa e tenta viver os encontros sem transformar o desejo em compromisso.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/anamorismo-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":1},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#spin-off","name":"Spin Off: O meu lado, o seu lado e a verdade","description":"Segundo livro da Trilogia Anamorismo. Pré-venda até 24 de dezembro de 2026. Lançamento em 31 de janeiro de 2027.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/spin-off-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":2,"datePublished":"2027-01-31","offers":[{"@type":"Offer","price":60,"priceCurrency":"BRL","url":"https://mpago.la/1vAsu1W","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Entrega em mãos"},{"@type":"Offer","price":70,"priceCurrency":"BRL","url":"https://mpago.la/1N3MyHa","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Envio incluído"}]},{"@type":"Book","@id":"https://dellsoares.github.io/anamorismo/#retrogosto","name":"Retrogosto: silêncio, travo e o som dos acordes possíveis","description":"Todas as histórias são iguais, contudo, o que fica quando elas escrevem seu capítulo final tem um gosto único em cada um.","author":{"@id":"https://dellsoares.github.io/anamorismo/#autor"},"inLanguage":"pt-BR","image":"https://dellsoares.github.io/anamorismo/assets/retrogosto-1x1.webp","isPartOf":{"@id":"https://dellsoares.github.io/anamorismo/#serie"},"position":3},{"@type":"Product","@id":"https://dellsoares.github.io/anamorismo/#combo","name":"Combo Anamorismo + Spin Off","description":"Os dois primeiros volumes físicos da Trilogia Anamorismo.","image":"https://dellsoares.github.io/anamorismo/assets/trilogia-nova.webp","brand":{"@type":"Brand","name":"Trilogia Anamorismo"},"offers":[{"@type":"Offer","price":110,"priceCurrency":"BRL","url":"https://mpago.la/1ArLn8D","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Entrega em mãos"},{"@type":"Offer","price":120,"priceCurrency":"BRL","url":"https://mpago.la/24c8ZGp","availability":"https://schema.org/PreOrder","priceValidUntil":"2026-12-24","description":"Envio incluído"}]}]}</script></head>
 <body>
@@ -605,7 +672,8 @@ body{padding-top:74px}
         const r=scene.getBoundingClientRect();
         if(r.bottom>-150&&r.top<vh+150){
           const f=Math.max(-1,Math.min(1,(vh*.5-(r.top+r.height*.5))/(vh*.8)));
-          scene.style.setProperty('--trilogy-drift',`${(f*13).toFixed(1)}px`);
+          scene.style.setProperty('--trilogy-drift',`${(f*9).toFixed(1)}px`);
+          scene.closest('.trilogy-section')?.style.setProperty('--trilogy-background-drift',`${(f*15).toFixed(1)}px`);
         }
       }
     }
